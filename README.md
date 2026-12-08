@@ -9,9 +9,10 @@ sounds ready to play.
 ![The MAIN page of NoctoSynth](images/page-main.png)
 
 <!-- web-only -->
-[![Watch the NoctoSynth demo video](images/demo-poster.jpg)](https://github.com/DumaDos/NoctoSynth/blob/main/media/noctosynth-demo.mp4)
 
-**Demo video (1 minute):** click the picture to watch it. Best listened to with headphones.
+https://github.com/user-attachments/assets/f92e01d0-c52f-4889-b9d3-ccc9feff3aa0
+
+**Demo video (1 minute).** Best listened to with headphones.
 
 This page is the manual. It is also in the download as a PDF: [NoctoSynth-Manual.pdf](NoctoSynth-Manual.pdf).
 <!-- /web-only -->
