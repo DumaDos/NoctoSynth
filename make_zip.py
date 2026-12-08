@@ -20,7 +20,7 @@ SDK = os.path.dirname(os.path.dirname(HERE))
 # about 25 files in Plugin Skins instead of about 226: refuse to package that.
 skins = os.path.join(HERE, "build", "DumaDos - VST - NoctoSynth", "Plugin Skins")
 if not os.path.isdir(skins) or len(os.listdir(skins)) < 200:
-    sys.exit("The build folder has no finished screen. Build with build.ps1 (see DEVELOPMENT.md), not tools/build.py alone.")
+    sys.exit("The build folder has no finished screen. Run postbuild.py after tools/build.py (see BUILDING.md).")
 
 for step in ([os.path.join(HERE, "make_manual.py")], [os.path.join(SDK, "tools", "package.py"), HERE]):
     r = subprocess.run([sys.executable] + step)
