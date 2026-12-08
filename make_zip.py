@@ -2,13 +2,15 @@
 
 Makes the PDF manual from the README (make_manual.py), runs the SDK's tools/package.py (the plugin folder,
 INSTALL.txt and README.md) and then adds NoctoSynth-Manual.pdf, LICENSE and the README's pictures to the
-same zip, dist/noctosynth-<version>-mpc.zip.
+same zip, dist/noctosynth-<version>-mpc.zip, and copies it to dist/NoctoSynth-<version>-mpc-sdk.zip, the
+name of the download on GitHub.
 
 Usage, from the SDK folder:  python plugins/NoctoSynth/make_zip.py
 SPDX-License-Identifier: MIT
 """
 import json
 import os
+import shutil
 import subprocess
 import sys
 import zipfile
@@ -37,3 +39,9 @@ with zipfile.ZipFile(zip_path, "a", zipfile.ZIP_DEFLATED) as z:
         if name not in have:
             z.write(os.path.join(HERE, name.replace("/", os.sep)), name)
 print("Added the manual, the licence and %d pictures to %s" % (len(extra) - 2, zip_path))
+
+# The name the download has on GitHub ("-mpc-sdk": built with the Akai MPC Plugin SDK), as plugin
+# catalogues expect it.
+release_path = os.path.join(HERE, "dist", "NoctoSynth-%s-mpc-sdk.zip" % version)
+shutil.copyfile(zip_path, release_path)
+print("Release copy:", release_path)
