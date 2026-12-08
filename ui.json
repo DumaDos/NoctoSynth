@@ -1,0 +1,756 @@
+{
+  "kit": {
+    "theme": "cyan",
+    "accent": "ff5fd0d8"
+  },
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "MAIN",
+      "background": "bg_main.png",
+      "controls": [
+        {
+          "param": "Macro 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Category",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Amp Attack",
+          "widget": "fader"
+        },
+        {
+          "param": "Macro 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Patch",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Amp Release",
+          "widget": "fader"
+        },
+        {
+          "param": "Macro 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Pattern",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Scan",
+          "widget": "knob"
+        },
+        {
+          "param": "Halo Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Macro 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Volume",
+          "widget": "fader"
+        },
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Rev Mix",
+          "widget": "fader"
+        }
+      ]
+    },
+    {
+      "name": "WAVE",
+      "background": "bg_wave.png",
+      "controls": [
+        {
+          "param": "Wave A",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Orbit Shape",
+          "widget": "knob"
+        },
+        {
+          "param": "Transpose",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Wave B",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Orbit Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Fine",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Wave C",
+          "widget": "knob"
+        },
+        {
+          "param": "Scan",
+          "widget": "knob"
+        },
+        {
+          "param": "Orbit Size",
+          "widget": "knob"
+        },
+        {
+          "param": "Glide",
+          "widget": "knob"
+        },
+        {
+          "param": "Wave D",
+          "widget": "knob"
+        },
+        {
+          "param": "A/B Balance",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Bend Range",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "VOICE",
+      "background": "bg_voice.png",
+      "controls": [
+        {
+          "param": "Voice Mode",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Detune",
+          "widget": "knob"
+        },
+        {
+          "param": "Noise",
+          "widget": "fader"
+        },
+        {
+          "param": "Sub Blend",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Unison",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Wide",
+          "widget": "knob"
+        },
+        {
+          "param": "Noise Tone",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Stack",
+          "widget": "knob"
+        },
+        {
+          "param": "Swirl",
+          "widget": "knob"
+        },
+        {
+          "param": "Noise Focus",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Strum",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Swirl Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Noise Env",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "SHAPE",
+      "background": "bg_shape.png",
+      "controls": [
+        {
+          "param": "Brightness",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Formant",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Filter Mode",
+          "widget": "knob"
+        },
+        {
+          "param": "Bloom",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Odd/Even",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Fmt Follow",
+          "widget": "knob"
+        },
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Stretch",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Blur",
+          "widget": "knob"
+        },
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Shift",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Tilt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Key Track",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "NOCTO",
+      "background": "bg_nocto.png",
+      "controls": [
+        {
+          "param": "Cloud",
+          "widget": "knob"
+        },
+        {
+          "param": "Ascend",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Halo Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Chord",
+          "widget": "knob"
+        },
+        {
+          "param": "Grain Size",
+          "widget": "knob"
+        },
+        {
+          "param": "Ascend Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Halo Feed",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Chord Root",
+          "widget": "knob"
+        },
+        {
+          "param": "Scatter",
+          "widget": "knob"
+        },
+        {
+          "param": "Ascend Width",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Halo Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Chord Lock",
+          "widget": "knob"
+        },
+        {
+          "param": "Cloud Tilt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Halo Tone",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Halo Width",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "ENV",
+      "background": "bg_env.png",
+      "controls": [
+        "empty",
+        "empty",
+        {
+          "param": "Vel Feel",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "PitchEnv Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "PitchEnv Dec",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "MOTION",
+      "background": "bg_motion.png",
+      "controls": [
+        {
+          "param": "LFO1 Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO2 Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Shimmer",
+          "widget": "knob"
+        },
+        {
+          "param": "Mutate",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO1 Shape",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO2 Shape",
+          "widget": "knob"
+        },
+        {
+          "param": "Drift",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "LFO1 Fade",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO2 Fade",
+          "widget": "knob"
+        },
+        {
+          "param": "Sweep",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Vibrato",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "MOD",
+      "background": "bg_mod.png",
+      "controls": [
+        {
+          "param": "Macro Dest A",
+          "widget": "knob"
+        },
+        {
+          "param": "Slot Source",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Macro Amt A",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Slot Dest",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Macro Dest B",
+          "widget": "knob"
+        },
+        {
+          "param": "Slot Amount",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Macro Amt B",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Slot Via",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "SEQ",
+      "background": "bg_seq.png",
+      "controls": [
+        {
+          "param": "Pattern",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Arp Order",
+          "widget": "knob"
+        },
+        {
+          "param": "Pat Gate",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Pat Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Arp Octaves",
+          "widget": "knob"
+        },
+        {
+          "param": "Pat Smooth",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Pat Length",
+          "widget": "knob"
+        },
+        {
+          "param": "Pat Hold",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Pat Depth",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Swing",
+          "widget": "knob"
+        },
+        {
+          "param": "Pat Mutate",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "STEPS",
+      "background": "bg_steps.png",
+      "controls": []
+    },
+    {
+      "name": "COLOR",
+      "background": "bg_color.png",
+      "controls": [
+        {
+          "param": "Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Crush",
+          "widget": "knob"
+        },
+        {
+          "param": "Ens Mode",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Cut",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Drive Type",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Wow/Flutter",
+          "widget": "knob"
+        },
+        {
+          "param": "Ensemble",
+          "widget": "knob"
+        },
+        {
+          "param": "Width",
+          "widget": "knob"
+        },
+        {
+          "param": "Drive Tone",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Ens Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Mono Bass",
+          "widget": "knob"
+        },
+        {
+          "param": "Drive Mix",
+          "widget": "fader"
+        }
+      ]
+    },
+    {
+      "name": "SPACE",
+      "background": "bg_space.png",
+      "controls": [
+        {
+          "param": "Delay Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Mode",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        {
+          "param": "Rev Space",
+          "widget": "knob"
+        },
+        {
+          "param": "Pre-delay",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Fdbk",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Tone",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Rev Tone",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Rev Mod",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Delay Mod",
+          "widget": "knob"
+        },
+        {
+          "param": "Rev Mix",
+          "widget": "fader"
+        },
+        "empty",
+        {
+          "param": "Delay Duck",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Spread",
+          "widget": "knob"
+        },
+        {
+          "param": "Rev Shimmer",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "SETUP",
+      "background": "bg_setup.png",
+      "controls": [
+        {
+          "param": "Polyphony",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Quality",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "CPU Test",
+          "widget": "switch",
+          "overlay": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Anim Rate",
+          "widget": "switch",
+          "overlay": "knob"
+        }
+      ]
+    },
+    {
+      "name": "FINE",
+      "background": "bg_fine.png",
+      "controls": [
+        {
+          "param": "Uni Spread",
+          "widget": "knob"
+        },
+        {
+          "param": "Vib Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Bits",
+          "widget": "knob"
+        },
+        {
+          "param": "Low Cut",
+          "widget": "knob"
+        },
+        {
+          "param": "Release Tilt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Sweep Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Lofi Noise",
+          "widget": "knob"
+        },
+        {
+          "param": "High Cut",
+          "widget": "knob"
+        },
+        {
+          "param": "Env2 Vel",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Ens Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Rev Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Vel>Bright",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Rev Low Cut",
+          "widget": "knob"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff0b0e0e",
+    "text": "fff0ebe0",
+    "muted": "ffa3aba5"
+  }
+}

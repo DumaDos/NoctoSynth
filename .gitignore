@@ -1,0 +1,8 @@
+# Build output, packages and working notes stay on the computer.
+build/
+dist/
+demo-video/
+DESIGN.md
+DEVELOPMENT.md
+__pycache__/
+*.pyc

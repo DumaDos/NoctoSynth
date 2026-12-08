@@ -1,0 +1,16 @@
+{
+  "name": "NoctoSynth",
+  "manufacturer": "DumaDos",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Dnct",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file64": "VST/noctosynth-arm64.so",
+  "description": "NoctoSynth 1.0.0: an additive synth for 64-bit MPCs (MPC Live III, MPC XL, MPC One G2, MPC Key 37 G2; tested on the MPC Live III). Up to 512 sine partials per voice, 46 waves and wavetables, spectral shaping, a noise layer, the signature layers (Orbit, Stack and Strum, Cloud, Ascend, the Resonant Halo, Chord Lock), macros, a modulation matrix, a pattern engine (Arp, Seq, Gate) and FX (drive, lo-fi, ensemble, delay, reverb with Freeze and Shimmer, EQ, width). 108 built-in programs (104 sounds in 13 categories plus 4 Init templates), browsed by Category and Patch on MAIN.",
+  "author": "DumaDos",
+  "url": "",
+  "license": "MIT"
+}
