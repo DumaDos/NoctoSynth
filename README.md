@@ -66,8 +66,9 @@ NoctoSynth is 64-bit only.
 
 ## Install
 
-1. Download `NoctoSynth-1.0.0-mpc-sdk.zip` from the
-   [Releases page](https://github.com/DumaDos/NoctoSynth/releases/latest) and unzip it on a computer.
+1. Download [NoctoSynth-1.0.0-mpc-sdk.zip](https://github.com/DumaDos/NoctoSynth/releases/latest/download/NoctoSynth-1.0.0-mpc-sdk.zip)
+   (it is also on the [Releases page](https://github.com/DumaDos/NoctoSynth/releases/latest)) and unzip it on a
+   computer.
 2. Connect a drive of the MPC to the computer (SD card, USB drive or the internal drive).
 3. Make a folder named `VST2 Plugins` at the top of that drive, if it is not there yet.
 4. Copy the whole folder `DumaDos - VST - NoctoSynth` into `VST2 Plugins`.
