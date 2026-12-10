@@ -10,6 +10,8 @@ sounds ready to play.
 
 <!-- web-only -->
 
+[![MPC Plugins](https://mpcplugins.github.io/badge/noctosynth.svg)](https://thediskking.com/plugins/noctosynth/)
+
 https://github.com/user-attachments/assets/f92e01d0-c52f-4889-b9d3-ccc9feff3aa0
 
 **Demo video (1 minute).** Best listened to with headphones.
